@@ -8,6 +8,7 @@ const Layout = () => {
 
   useEffect(() => {
     if (!location.hash) {
+      window.scrollTo({ top: 0, left: 0, behavior: "smooth" });
       return;
     }
 
@@ -38,7 +39,7 @@ const Layout = () => {
     };
 
     tryScroll();
-  }, [location.hash, location.pathname]);
+  }, [location.hash, location.key, location.pathname]);
 
   return (
     <div
