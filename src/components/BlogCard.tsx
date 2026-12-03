@@ -23,48 +23,48 @@ const BlogCard: React.FC<BlogCardProps> = ({
   const navigate = useNavigate();
 
   return (
-    <article className="overflow-hidden rounded-3xl border border-[#2D0050]/10 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+    <div className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow duration-300">
       <div
-        className="h-48 cursor-pointer overflow-hidden"
+        className="h-48 overflow-hidden cursor-pointer"
         onClick={() => navigate(`/blog/${id}`)}
       >
         <img
           src={image}
           alt={title}
-          className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+          className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
         />
       </div>
       <div className="p-5 md:p-6">
-        <div className="mb-3 flex items-center justify-between">
+        <div className="flex items-center justify-between mb-3">
           <span
-            className="rounded-full px-3 py-1 text-xs font-bold text-white"
+            className="px-3 py-1 rounded-full text-white text-xs font-semibold"
             style={{ backgroundColor: COLORS.brown }}
           >
             {category}
           </span>
-          <span className="text-xs text-[#2D0050]/50">{readTime}</span>
+          <span className="text-xs text-gray-600">{readTime}</span>
         </div>
         <h3
-          className="mb-2 cursor-pointer text-lg font-bold leading-snug text-[#2D0050] hover:text-[#F06000]"
+          className="text-lg font-bold text-gray-900 mb-2 leading-snug cursor-pointer hover:opacity-80"
           onClick={() => navigate(`/blog/${id}`)}
         >
           {title}
         </h3>
-        <p className="mb-4 line-clamp-2 text-sm leading-relaxed text-[#2D0050]/65">
+        <p className="text-sm text-gray-700 mb-4 leading-relaxed line-clamp-2">
           {excerpt}
         </p>
-        <div className="flex items-center justify-between border-t border-[#2D0050]/10 pt-4">
-          <span className="text-xs text-[#2D0050]/50">{date}</span>
+        <div className="flex items-center justify-between pt-4 border-t border-gray-100">
+          <span className="text-xs text-gray-600">{date}</span>
           <button
             onClick={() => navigate(`/blog/${id}`)}
-            className="text-sm font-bold transition-all duration-200 hover:gap-2"
+            className="text-sm font-semibold transition-all duration-200 hover:gap-2"
             style={{ color: COLORS.brown }}
           >
             Read More →
           </button>
         </div>
       </div>
-    </article>
+    </div>
   );
 };
 

@@ -6,7 +6,7 @@ export const COLORS = {
 
 export const APP_STORE_LINKS = {
   android: "https://play.google.com/store/apps/dev?id=7360729639557371586",
-  web: "https://www.app.chopasap.com",
+  ios: "https://apps.apple.com",
 };
 
 
