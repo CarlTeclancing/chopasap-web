@@ -1,4 +1,4 @@
-import terms from "../../../shared/customerTerms.json";
+import terms from "../data/customerTerms.json";
 import LegalPage from "../components/LegalPage";
 
 const Terms = () => (

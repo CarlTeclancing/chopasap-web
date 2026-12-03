@@ -1,4 +1,4 @@
-import privacy from "../../../shared/customerPrivacy.json";
+import privacy from "../data/customerPrivacy.json";
 import LegalPage from "../components/LegalPage";
 
 const PrivacyPolicy = () => (
