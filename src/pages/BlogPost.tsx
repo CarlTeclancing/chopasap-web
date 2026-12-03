@@ -46,7 +46,7 @@ const BlogPost = () => {
       <div
         className="h-96 md:h-[500px] bg-fixed bg-cover bg-center relative"
         style={{
-          backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("${post.image}")`,
+          backgroundImage: `linear-gradient(rgba(45, 0, 80, 0.72), rgba(45, 0, 80, 0.66)), url("${post.image}")`,
         }}
       >
         <div className="absolute inset-0 flex items-center justify-center">
@@ -79,11 +79,11 @@ const BlogPost = () => {
       </div>
 
       {/* Content */}
-      <div className="max-w-4xl mx-auto px-4 py-12 md:py-20">
+      <div className="max-w-4xl mx-auto px-4 py-12 md:py-20 text-[#2D0050]">
         {/* Back Button */}
         <button
           onClick={() => navigate("/blog")}
-          className="flex items-center gap-2 text-gray-600 hover:text-gray-900 mb-8 transition-colors duration-200"
+          className="flex items-center gap-2 text-[#2D0050]/60 hover:text-[#F06000] mb-8 transition-colors duration-200"
         >
           <ArrowLeft className="w-5 h-5" />
           Back to Blog
@@ -92,7 +92,7 @@ const BlogPost = () => {
         {/* Article Content */}
         <article className="prose prose-lg max-w-none">
           <div
-            className="text-gray-800 leading-relaxed"
+            className="text-[#2D0050]/80 leading-relaxed"
             style={{
               fontSize: "1.125rem",
               lineHeight: "1.75",
@@ -104,7 +104,7 @@ const BlogPost = () => {
                 return (
                   <h1
                     key={index}
-                    className="text-4xl font-bold text-gray-900 mb-6 mt-8"
+                    className="text-4xl font-bold text-[#2D0050] mb-6 mt-8"
                   >
                     {paragraph.replace("# ", "")}
                   </h1>
@@ -114,7 +114,7 @@ const BlogPost = () => {
                 return (
                   <h2
                     key={index}
-                    className="text-3xl font-bold text-gray-900 mb-4 mt-8"
+                    className="text-3xl font-bold text-[#2D0050] mb-4 mt-8"
                   >
                     {paragraph.replace("## ", "")}
                   </h2>
@@ -124,7 +124,7 @@ const BlogPost = () => {
                 return (
                   <h3
                     key={index}
-                    className="text-2xl font-bold text-gray-900 mb-3 mt-6"
+                    className="text-2xl font-bold text-[#2D0050] mb-3 mt-6"
                   >
                     {paragraph.replace("### ", "")}
                   </h3>

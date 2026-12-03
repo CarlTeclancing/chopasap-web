@@ -28,7 +28,7 @@ const Blog = () => {
         className="py-20 md:py-25 px-4 bg-fixed md:px-6 relative"
         style={{
           backgroundImage:
-            'linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://images.unsplash.com/photo-1604719312566-8912e9227c6a?q=80&w=1920&fit=crop")',
+            'linear-gradient(rgba(45, 0, 80, 0.82), rgba(45, 0, 80, 0.78)), url("https://images.unsplash.com/photo-1604719312566-8912e9227c6a?q=80&w=1920&fit=crop")',
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
@@ -45,7 +45,7 @@ const Blog = () => {
       </div>
 
       {/* Content Section */}
-      <div className="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-20">
+      <div className="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-20 text-[#2D0050]">
         {/* Category Filter */}
         <div className="flex gap-2 md:gap-4 mb-12 overflow-x-auto pb-2">
           {categories.map((cat) => (
@@ -55,7 +55,7 @@ const Blog = () => {
               className={`px-4 md:px-6 py-2 rounded-full font-semibold transition-all duration-200 whitespace-nowrap ${
                 selectedCategory === cat.toLowerCase()
                   ? "text-white"
-                  : "bg-gray-100 text-gray-900 hover:bg-gray-200"
+                  : "bg-white text-[#2D0050] hover:bg-[#F06000]/10"
               }`}
               style={
                 selectedCategory === cat.toLowerCase()
@@ -75,7 +75,7 @@ const Blog = () => {
 
         {/* Blog Grid */}
         <div>
-          <h3 className="text-2xl md:text-3xl font-bold text-gray-900 mb-8">
+          <h3 className="text-2xl md:text-3xl font-bold text-[#2D0050] mb-8">
             {selectedCategory === "all" ? "Latest Articles" : "Articles"}
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

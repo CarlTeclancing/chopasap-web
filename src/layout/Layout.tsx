@@ -1,4 +1,4 @@
-import  { useEffect } from "react";
+import { useEffect } from "react";
 import Header from "./Header";
 import { Outlet, useLocation } from "react-router";
 import Footer from "./Footer";
@@ -41,19 +41,9 @@ const Layout = () => {
   }, [location.hash, location.pathname]);
 
   return (
-    <div
-      style={{
-        overflowX: "hidden",
-      }}
-    >
+    <div className="min-h-screen overflow-x-hidden bg-[#FFF9ED]">
       <Header />
       <Outlet />
-      <div
-        className="w-screen bg-white"
-        style={{
-          height: "50vh",
-        }}
-      ></div>
       <Footer />
     </div>
   );
