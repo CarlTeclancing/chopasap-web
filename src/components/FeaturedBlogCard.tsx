@@ -75,6 +75,7 @@ const FeaturedBlogCard: React.FC<FeaturedBlogCardProps> = ({
             >
               Read Article
             </button>
+          </div>
         </div>
       </div>
     </article>
